@@ -1,0 +1,6 @@
+com\inkwell\post\PostServiceApplication.class
+com\inkwell\post\controller\PostController.class
+com\inkwell\post\util\HtmlSanitizer.class
+com\inkwell\post\domain\Post.class
+com\inkwell\post\repository\PostRepository.class
+com\inkwell\post\seeder\DevToDataSeeder.class
