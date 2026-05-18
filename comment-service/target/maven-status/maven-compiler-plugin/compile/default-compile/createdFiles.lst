@@ -1,0 +1,6 @@
+com\inkwell\comment\dto\CommentNode.class
+com\inkwell\comment\util\HtmlSanitizer.class
+com\inkwell\comment\domain\Comment.class
+com\inkwell\comment\CommentServiceApplication.class
+com\inkwell\comment\controller\CommentController.class
+com\inkwell\comment\repository\CommentRepository.class
